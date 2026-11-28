@@ -21,7 +21,6 @@ The project is a full **Student Management System** that combines:
 | Field | Details |
 |---|---|
 | **Name** | Abd Al-Rhman Saleem Al Nawati |
-| **ID** | 120230777 |
 | **Course** | Programming 3 — CSCI 2308 |
 | **Instructor** | Dr. Abdelkareem Alashqar |
 | **Semester** | 2nd Semester 2025/2026 |
